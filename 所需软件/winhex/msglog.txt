@@ -1,0 +1,36 @@
+﻿WinHex 19.9 x86
+2021/03/11  14:28:04  "C:\Users\CuiCG\Desktop\对抗实践课-ccg\stega_image\stega_image_height\stega_height2.png" 未被发现。
+WinHex 19.9 x86
+2021/03/11  15:25:51  错误 
+2021/03/11  15:25:54  错误 
+WinHex 19.9 x86
+2021/03/15  10:24:06  WinHex 无效文件: user.txt. Do not proceed!
+2021/03/15  10:24:12  WinHex 无效文件: user.txt. Do not proceed!
+2021/03/15  10:24:18  "C:\Users\CuiCG\Desktop\资源demo\image\image_height\height_logo.png" 未被发现。
+WinHex 19.9 x86
+2021/03/15  11:36:01  zip1.zip 文件 不包含偏移 205。
+2021/03/15  11:37:56  zip1.zip 文件 不包含偏移 197。
+2021/03/15  11:38:00  zip1.zip 文件 不包含偏移 182。
+WinHex 19.9 x86
+2021/03/15  16:42:06  zip1.zip 文件 不包含偏移 206。
+WinHex 19.9 x86
+2021/03/17  17:02:08  WinHex 
+WinHex 19.9 x86
+2021/03/17  17:09:43  WinHex 
+WinHex 19.9 x86
+2021/03/17  17:33:40  WinHex 
+2021/03/17  17:33:55  WinHex 
+2021/03/17  18:25:20  WinHex 
+2021/03/17  18:25:31  WinHex 
+2021/03/17  18:25:58  WinHex 
+WinHex 19.9 x86
+2021/03/17  19:13:23  WinHex 
+2021/03/17  19:14:22  WinHex 
+2021/03/17  19:14:34  WinHex 
+WinHex 19.9 x86
+2022/03/03  15:40:13  无法 创建 "C:\Users\CuiCG\AppData\Local\Temp\WinHex 002.tmp". 请确定文件夹存在，文件没有写保护。 系统找不到指定的路径。
+2022/03/03  15:40:13  Error #3 无法 创建 "C:\Users\CuiCG\AppData\Local\Temp\WinHex 002.tmp". 请确定文件夹存在，文件没有写保护。 系统找不到指定的路径。
+2022/03/03  15:40:53  无法 创建 "C:\Users\CuiCG\AppData\Local\Temp\WinHex 002.tmp". 请确定文件夹存在，文件没有写保护。 系统找不到指定的路径。
+2022/03/03  15:40:53  Error #3 无法 创建 "C:\Users\CuiCG\AppData\Local\Temp\WinHex 002.tmp". 请确定文件夹存在，文件没有写保护。 系统找不到指定的路径。
+WinHex 19.9 x86
+2023/02/04  09:51:22  WinHex 
